@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Screen wellness software and the 20-20-20 evidence base: Tether, a macOS break-reminder app, and what the trials do and do not support"
+type: dataset
+authors:
+  - family-names: "Malikian"
+    given-names: "Raphael T."
+    email: "rtmalikian@gmail.com"
+    orcid: "https://orcid.org/0009-0008-4326-4205"
+    affiliation: "Independent researcher, Palmdale, CA, USA"
+version: "1.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25577619"
+url: "https://rtmalikian.github.io/screen-wellness-tether-20-20-20/"
+repository-code: "https://github.com/rtmalikian/screen-wellness-tether-20-20-20"
+license: CC-BY-4.0
+keywords:
+  - 20-20-20 rule
+  - digital eye strain
+  - micro-breaks
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: "Malikian"
+      given-names: "Raphael T."
+      orcid: "https://orcid.org/0009-0008-4326-4205"
+  title: "Screen wellness software and the 20-20-20 evidence base: Tether, a macOS break-reminder app, and what the trials do and do not support"
+  year: 2026
+  publisher: "Zenodo"
+  doi: "10.5281/zenodo.25577619"
+  url: "https://doi.org/10.5281/zenodo.25577619"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25577619"
+    description: "Version DOI (v1, 23 December 2026)"
+  - type: doi
+    value: "10.5281/zenodo.25577618"
+    description: "All-versions (concept) DOI"
